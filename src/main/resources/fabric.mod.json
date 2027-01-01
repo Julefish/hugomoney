@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "hugomoney",
+  "version": "1.0.0",
+  "name": "HugoSMP Money HUD",
+  "environment": "client",
+  "entrypoints": { "client": ["de.hugomoney.HugoMoney"] },
+  "depends": { "minecraft": "~26.3", "fabricloader": ">=0.19.5", "fabric-api": "*", "java": ">=25" }
+}
